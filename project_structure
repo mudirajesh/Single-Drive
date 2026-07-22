@@ -1,0 +1,27 @@
+TelegramDownloaderBot/
+├── main.py
+├── config.py
+├── requirements.txt
+├── runtime.txt
+├── database/
+│ ├── init.py
+│ ├── mongodb.py
+│ └── users.py
+├── handlers/
+│ ├── init.py
+│ ├── start.py
+│ ├── help.py
+│ ├── settings.py
+│ ├── broadcast.py
+│ ├── premium.py
+│ ├── cancel.py
+│ ├── link_handler.py
+│ └── file_handler.py
+└── utils/
+├── init.py
+├── progress.py
+├── downloader.py
+├── uploader.py
+├── thumbnail.py
+├── queue_manager.py
+└── helpers.py
